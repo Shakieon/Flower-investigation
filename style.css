@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  background: #87ceeb;
+}
+
+#gameCanvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  background: #87ceeb;
+}
+
+#ui {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hud {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  right: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  z-index: 5;
+}
+
+.box {
+  background: rgba(255,255,255,.95);
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-weight: bold;
+  box-shadow: 0 6px 18px rgba(0,0,0,.12);
+}
+
+.instructions {
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  background: rgba(255,255,255,.92);
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-weight: bold;
+  z-index: 5;
+}
+
+.popup {
+  position: absolute;
+  top: 16%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(760px, 90%);
+  background: #fff;
+  padding: 22px;
+  border-radius: 22px;
+  pointer-events: auto;
+  box-shadow: 0 16px 50px rgba(0,0,0,.3);
+  z-index: 10;
+}
+
+.popup h1, .popup h2 {
+  margin-top: 0;
+}
+
+.popup button {
+  display: block;
+  width: 100%;
+  margin: 9px 0;
+  padding: 13px;
+  border: none;
+  border-radius: 12px;
+  background: #e5e7eb;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.popup button:hover {
+  background: #d1fae5;
+}
+
+.startBtn {
+  background: #059669 !important;
+  color: white;
+  font-size: 18px !important;
+}
